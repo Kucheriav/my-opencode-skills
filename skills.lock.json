@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "description": "Pinned OpenCode global skills set. Upstream repositories are fetched anonymously at the exact commits below; their contents are not stored in this repository.",
+  "expected": {
+    "total": 382,
+    "advertised": 76
+  },
+  "packs": [
+    {
+      "name": "anthropic",
+      "description": "Official Anthropic skills (documents, design, tooling).",
+      "repo": "https://github.com/anthropics/skills.git",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "source": "skills",
+      "mode": "dirs"
+    },
+    {
+      "name": "ecc",
+      "description": "Everything Claude Code: 329 skills. Only the autoinvoke list is advertised to the model; all other skills are installed hidden (disable-model-invocation: true) and can be called explicitly by id.",
+      "repo": "https://github.com/affaan-m/ECC.git",
+      "commit": "5f4c295bc1d4b8fc0196e2f5ae18a8a8392649e0",
+      "source": "skills",
+      "mode": "dirs",
+      "autoinvoke": [
+        "tdd-workflow",
+        "verification-loop",
+        "security-review",
+        "coding-standards",
+        "frontend-patterns",
+        "backend-patterns",
+        "api-design",
+        "e2e-testing",
+        "eval-harness",
+        "strategic-compact",
+        "token-budget-advisor",
+        "prompt-optimizer",
+        "prompt-caching-strategy",
+        "error-handling",
+        "git-workflow",
+        "codebase-onboarding",
+        "iterative-retrieval",
+        "architecture-decision-records",
+        "database-migrations",
+        "deployment-patterns",
+        "docker-patterns",
+        "code-tour",
+        "conventional-commit-review",
+        "frontend-a11y",
+        "make-interfaces-feel-better"
+      ],
+      "renames": {
+        "design-system": "ecc-design-system"
+      }
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "description": "Design, UI/UX, brand, banner and slide skills.",
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "commit": "c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6",
+      "source": ".claude/skills",
+      "mode": "dirs"
+    },
+    {
+      "name": "caveman",
+      "description": "Terse communication and context-saving skills (markdown skills only; no CLI/hooks).",
+      "repo": "https://github.com/JuliusBrussee/caveman.git",
+      "commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
+      "source": "skills",
+      "mode": "dirs",
+      "exclude": [
+        "generated",
+        "native"
+      ]
+    },
+    {
+      "name": "hallmark",
+      "description": "Anti-template web design skill (instructions, references, scripts).",
+      "repo": "https://github.com/Nutlope/hallmark.git",
+      "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "source": "skills/hallmark",
+      "mode": "skill"
+    },
+    {
+      "name": "graphify",
+      "description": "Knowledge graph skill for repositories and documents (skill only; Python CLI installed separately).",
+      "repo": "https://github.com/Graphify-Labs/graphify.git",
+      "commit": "ceb04c798b4043608bfa890b1eb2483cd0abc16f",
+      "source": "skills/graphify",
+      "mode": "skill"
+    },
+    {
+      "name": "archify",
+      "description": "Architecture, workflow, sequence, ERD and other diagram skills with HTML/PNG/WebM rendering.",
+      "repo": "https://github.com/tt-a1i/archify.git",
+      "commit": "cbda75c83a56e32508554ddb94c5a7cc2c7c6a77",
+      "source": "archify",
+      "mode": "skill"
+    },
+    {
+      "name": "archify-pr",
+      "description": "Pull request and branch change explanation with archify diagrams.",
+      "repo": "https://github.com/tt-a1i/archify.git",
+      "commit": "cbda75c83a56e32508554ddb94c5a7cc2c7c6a77",
+      "source": "archify-pr",
+      "mode": "skill"
+    },
+    {
+      "name": "planning-with-files",
+      "description": "File-based planning workflow (OpenCode version of the skill).",
+      "repo": "https://github.com/OthmanAdi/planning-with-files.git",
+      "commit": "9aad6a45c050258d7d90aee304f18338f073f45a",
+      "source": ".opencode/skills/planning-with-files",
+      "mode": "skill"
+    }
+  ]
+}
