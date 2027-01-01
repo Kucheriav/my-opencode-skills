@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "description": "Pinned OpenCode global skills set. Upstream repositories are fetched anonymously at the exact commits below; their contents are not stored in this repository.",
   "expected": {
-    "total": 382,
-    "advertised": 76
+    "total": 383,
+    "advertised": 77
   },
   "packs": [
     {
@@ -110,6 +110,14 @@
       "repo": "https://github.com/OthmanAdi/planning-with-files.git",
       "commit": "9aad6a45c050258d7d90aee304f18338f073f45a",
       "source": ".opencode/skills/planning-with-files",
+      "mode": "skill"
+    },
+    {
+      "name": "logo-design",
+      "description": "Logo and brand-mark design workflow with SVG audit, preview, presentation and export tools, plus a 1,400+ logo reference library (reference only, not redistributed here).",
+      "repo": "https://github.com/kaankiziltug/logo-design-skill.git",
+      "commit": "9e92d677c1c4b971c13f492d62d81a3de7d27442",
+      "source": "skills/logo-design",
       "mode": "skill"
     }
   ]
